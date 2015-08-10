@@ -65,9 +65,9 @@ set matchpairs+=<:>
 
 #### シンタックスハイライト
 
-* __[cpp-vim](https://github.com/vim-jp/cpp-vim)__
+* __[vim-cpp](https://github.com/vim-jp/vim-cpp)__
  * C++ の最新版のシンタックス
- * 一部を除いて Vim 7.4 に取り込み済み
+ * Vim 7.4 に取り込み済み
 * __[STL-Syntax](https://github.com/Mizuchi/STL-Syntax)__
  * C++11/14 の STL のシンタックス
  * STL の関数名等がシンタックスとして追加される
